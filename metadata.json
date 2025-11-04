@@ -1,0 +1,5 @@
+{
+  "name": "UGC_Image_G_S_V01",
+  "description": "An application that allows users to upload an image or provide a URL, and then generates various artistic and stylized versions of it using AI. Styles include black and white, comic book, background removal, and more.",
+  "requestFramePermissions": []
+}
